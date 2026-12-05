@@ -42,6 +42,7 @@ import { APP_VERSION, HOSTED_APP_CHANNEL, HOSTED_APP_CHANNEL_LABEL } from "../..
 import { AboutVersionTitle } from "./AboutVersionTitle";
 import { CliCommandSettingsRow } from "./CliCommandSettingsRow";
 import { MobileAppSettingsRow } from "./MobileAppSettingsRow";
+import { UpstreamUpdateSettingsRow } from "../../customt3/UpstreamUpdateSettingsRow";
 import {
   canCheckForUpdate,
   getDesktopUpdateActionError,
@@ -2530,6 +2531,7 @@ export function AboutSettingsPanel() {
             />
           </>
         )}
+        <UpstreamUpdateSettingsRow />
         <MobileAppSettingsRow />
         {primaryEnvironmentId === null ? null : (
           <SettingsRow

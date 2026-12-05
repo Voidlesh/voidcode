@@ -1039,6 +1039,12 @@ const SETTINGS_SEARCH_ITEMS = [
     searchTerms: [msg("about check for updates download install upgrade release")],
   },
   {
+    id: "voidcode-upstream",
+    title: msg("Original T3 Code updates"),
+    to: "/settings/about",
+    searchTerms: [msg("VoidCode fork upstream merge stable release")],
+  },
+  {
     id: "update-track",
     title: msg("Update track"),
     to: "/settings/about",
