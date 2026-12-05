@@ -21,7 +21,7 @@ describe("VoidCode upstream releases", () => {
       missingCommits: 7,
     });
     expect(fetch).toHaveBeenLastCalledWith(
-      `https://api.github.com/repos/pingdotgg/t3code/compare/Voidlesh:main...pingdotgg:${sha}?per_page=1`,
+      `https://api.github.com/repos/pingdotgg/t3code/compare/Voidlesh:main...pingdotgg:${sha}?per_page=1&page=2`,
       { credentials: "omit", signal },
     );
   });

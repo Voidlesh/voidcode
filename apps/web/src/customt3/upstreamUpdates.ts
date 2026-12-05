@@ -19,8 +19,9 @@ export async function checkUpstreamStable(signal: AbortSignal) {
 
   const { tag_name: tag } = Schema.decodeUnknownSync(releaseSchema)(await load("releases/latest"));
   const { sha } = Schema.decodeUnknownSync(commitSchema)(await load(`commits/${tag}`));
+  // GitHub only returns the file diff on the first comparison page.
   const { ahead_by: missingCommits } = Schema.decodeUnknownSync(comparisonSchema)(
-    await load(`compare/Voidlesh:main...pingdotgg:${sha}?per_page=1`),
+    await load(`compare/Voidlesh:main...pingdotgg:${sha}?per_page=1&page=2`),
   );
   return { tag, sha, missingCommits };
 }

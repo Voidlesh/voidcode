@@ -116,8 +116,8 @@ export function UpstreamUpdateSettingsRow() {
               projectCwd: project.workspaceRoot,
               baseBranch: "main",
               startFromOrigin: true,
-              requireWorktree: true,
             },
+            runSetupScript: true,
           },
         },
       });
